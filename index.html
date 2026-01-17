@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>柴犬小五的贪吃蛇冒险</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1 class="game-title">柴犬小五的贪吃蛇冒险</h1>
+        <div class="game-info">
+            <div class="score">分数: <span id="score">0</span></div>
+            <div class="controls">使用方向键控制</div>
+        </div>
+        <div class="game-description">
+            <h3>游戏说明</h3>
+            <p>帮助柴犬小五收集食物，留下闪亮的狗脚印！</p>
+            <ul>
+                <li>使用方向键控制小五的移动</li>
+                <li>吃到食物后小五会变长，同时留下狗脚印</li>
+                <li>不要撞到墙壁或自己的身体</li>
+                <li>每吃一个食物得10分，挑战更高分数！</li>
+            </ul>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div class="game-over" id="gameOver">
+            <div class="game-over-content">
+                <h2>游戏结束</h2>
+                <p>小五的最终分数: <span id="finalScore">0</span></p>
+                <button id="restartBtn">重新开始冒险</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
